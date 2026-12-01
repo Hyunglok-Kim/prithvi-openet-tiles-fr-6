@@ -11,7 +11,7 @@ grayscale PNG that holds values, not colours: `value = DN × dn_step`, `DN 255 =
 These tiles are for looking, not for analysis — they are resampled to Web Mercator, averaged and
 rounded. Use the GeoTIFFs for any calculation; they will be released after the paper is accepted.
 
-Made by `pipeline/make_preview_copy.py` of the portal repository from data version `prototype-2026-11-21`.
+Made by `pipeline/make_preview_copy.py` of the portal repository from data version `prototype-2026-12-01`.
 Do not edit by hand: rebuild and replace.
 
 HydroAI Lab, Gwangju Institute of Science and Technology — hyunglokkim@gist.ac.kr
